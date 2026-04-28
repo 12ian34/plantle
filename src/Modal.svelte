@@ -51,7 +51,7 @@
   transition:fly={{ y: 0, duration: 250 }}
   on:introstart
   on:outroend
-/>
+></div>
 
 <div class="modal" role="dialog" aria-modal="true" bind:this={modal}>
   <slot name="header" />
