@@ -8,7 +8,7 @@ Live site: https://plantle.netlify.app
 
 ## Tech Stack
 
-- **Frontend**: Svelte (v4) with Rollup bundler
+- **Frontend**: Svelte (v5) with Rollup bundler
 - **Hosting**: Netlify (static site + serverless functions)
 - **Database**: Supabase (stores the word list in `plantle` table)
 - **Dictionary API**: dictionaryapi.dev (validates user guesses are real words)
